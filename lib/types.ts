@@ -19,6 +19,8 @@ export type FieldType =
   | "aadhaar_no"
   | "photo"
   | "photo_no"
+  | "tehsil"
+  | "district"
 
 export type CanvasElement = {
   id: string
@@ -60,6 +62,8 @@ export type StudentData = {
   mother_name: string
   aadhaar_no: string
   photo_no: string
+  tehsil: string
+  district: string
   photoNumber?: string
   photoUrl?: string
   photoStatus?: "matched" | "missing"
@@ -77,6 +81,8 @@ export const FIELD_LABELS: Record<FieldType, string> = {
   aadhaar_no: "Aadhaar Number",
   photo: "Photo",
   photo_no: "Photo Number (P)",
+  tehsil: "Tehsil",
+  district: "District",
 }
 
 export const FIELD_PLACEHOLDERS: Record<FieldType, string> = {
@@ -90,6 +96,8 @@ export const FIELD_PLACEHOLDERS: Record<FieldType, string> = {
   aadhaar_no: "{{aadhaar_no}}",
   photo: "{{photo}}",
   photo_no: "{{P-xxx}}",
+  tehsil: "{{tehsil}}",
+  district: "{{district}}",
 }
 
 export type StoredTemplate = {

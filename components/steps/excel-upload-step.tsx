@@ -77,6 +77,10 @@ export function ExcelUploadStep() {
               fieldType = "mother_name"
             } else if (normalizedHeader.includes("aadhaar") || normalizedHeader.includes("aadhar")) {
               fieldType = "aadhaar_no"
+            } else if (normalizedHeader.includes("tehsil")) {
+              fieldType = "tehsil"
+            } else if (normalizedHeader.includes("district")) {
+              fieldType = "district"
             } else if (normalizedHeader.includes("photo") && !normalizedHeader.includes("no")) {
               fieldType = "photo"
             } else if (
